@@ -26,8 +26,8 @@
       <animate attributeName="stroke-dashoffset" from="920" to="0" dur="2.8s" repeatCount="indefinite"/>
     </path>
 
-    <!-- Detailed 16-Bit Center Spider Emblem (larger) -->
-    <g transform="translate(430.5, 4.5) scale(1.3)">
+    <!-- Detailed 16-Bit Center Spider Emblem (balanced size) -->
+    <g transform="translate(433.2, 7.2) scale(1.12)">
       <rect x="0" y="0" width="30" height="30" rx="5" fill="#090d16" stroke="#ef4444" stroke-width="1.5"/>
 
       <!-- 8 Symmetrical Articulated Pixel Spider Legs -->
