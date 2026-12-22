@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/web-divider.svg?v=4" alt="Spider-web divider" width="100%" />
+  <img src="./assets/web-divider.svg?v=5" alt="Spider-web divider" width="90%" />
 </p>
 
 ## Quick Setup
@@ -65,7 +65,7 @@ If you do not need the live clock or GitHub stats, copy `assets/banner-main.svg`
 ```
 
 <p align="center">
-  <img src="./assets/web-divider.svg?v=4" alt="Spider-web divider" width="100%" />
+  <img src="./assets/web-divider.svg?v=5" alt="Spider-web divider" width="90%" />
 </p>
 
 ## Query Parameters
@@ -87,7 +87,7 @@ Examples:
 ```
 
 <p align="center">
-  <img src="./assets/web-divider.svg?v=4" alt="Spider-web divider" width="100%" />
+  <img src="./assets/web-divider.svg?v=5" alt="Spider-web divider" width="90%" />
 </p>
 
 ## Animation Breakdown (25s Loop)
@@ -103,7 +103,7 @@ Examples:
 | `5.0s – 25.0s` | Act 5 (`BUG`) | Dual-wrist electro-web barrage trapping the `BUG` in a cocoon, followed by a victory flip (`+100`). |
 
 <p align="center">
-  <img src="./assets/web-divider.svg?v=4" alt="Spider-web divider" width="100%" />
+  <img src="./assets/web-divider.svg?v=5" alt="Spider-web divider" width="90%" />
 </p>
 
 ## Matching 16-Bit Avatar
