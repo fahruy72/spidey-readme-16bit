@@ -1,94 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="16-bit cyberpunk spider-web divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="animated spider web divider">
   <defs>
-    <linearGradient id="wdPulseR" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0" />
-      <stop offset="35%" stop-color="#f43f5e" stop-opacity="1" />
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="1" />
-      <stop offset="80%" stop-color="#38bdf8" stop-opacity="1" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    <linearGradient id="dGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ef4444" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#2563eb" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </linearGradient>
-
-    <linearGradient id="wdPulseL" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0" />
-      <stop offset="40%" stop-color="#2dd4bf" stop-opacity="0.95" />
-      <stop offset="65%" stop-color="#facc15" stop-opacity="1" />
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
-    </linearGradient>
-
-    <filter id="wdGlow" x="-20%" y="-80%" width="140%" height="260%">
-      <feGaussianBlur stdDeviation="2.2" result="b" />
+    <filter id="dGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
 
   <g shape-rendering="crispEdges">
-    <!-- Left & Right PCB / Web-Silk Rails -->
-    <line x1="16" y1="22" x2="884" y2="22" stroke="#1e293b" stroke-width="2" />
-    <line x1="16" y1="22" x2="884" y2="22" stroke="#334155" stroke-width="1" stroke-dasharray="8 6" />
+    <!-- Static Web Silk Baseline -->
+    <line x1="0" y1="20" x2="900" y2="20" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
 
-    <!-- End-cap Nodes -->
-    <rect x="10" y="19" width="6" height="6" fill="#090d16" stroke="#f43f5e" stroke-width="1.5" />
-    <rect x="884" y="19" width="6" height="6" fill="#090d16" stroke="#38bdf8" stroke-width="1.5" />
-
-    <!-- Symmetrical Circuit / Web Nodes -->
-    <rect x="196" y="19" width="6" height="6" fill="#090d16" stroke="#38bdf8" stroke-width="1.2" />
-    <rect x="698" y="19" width="6" height="6" fill="#090d16" stroke="#f43f5e" stroke-width="1.2" />
-
-    <!-- Oscilloscope / Spider-Sense Waveform Path -->
-    <path d="M 16 22 H 196 L 210 22 L 218 10 L 226 34 L 234 14 L 242 26 L 250 22 H 416 L 424 12 L 432 32 L 438 22 H 462 L 468 12 L 476 32 L 484 22 H 650 L 658 18 L 666 34 L 674 10 L 682 26 L 690 22 H 884"
-          fill="none" stroke="#1e293b" stroke-width="1.6" />
-
-    <!-- Pulse 1: Left -> Right (Crimson -> White -> Cyan) -->
-    <path d="M 16 22 H 196 L 210 22 L 218 10 L 226 34 L 234 14 L 242 26 L 250 22 H 416 L 424 12 L 432 32 L 438 22 H 462 L 468 12 L 476 32 L 484 22 H 650 L 658 18 L 666 34 L 674 10 L 682 26 L 690 22 H 884"
-          fill="none" stroke="url(#wdPulseR)" stroke-width="2.6" stroke-dasharray="150 780" filter="url(#wdGlow)">
-      <animate attributeName="stroke-dashoffset" from="930" to="0" dur="2.6s" repeatCount="indefinite" />
+    <!-- Animated Web Pulse (Left -> Right) -->
+    <path d="M 0 20 H 210 L 222 8 L 234 32 L 246 14 L 258 20 H 430 L 442 6 L 454 34 L 466 12 L 478 20 H 650 L 662 10 L 674 30 L 686 15 L 698 20 H 900"
+          fill="none" stroke="url(#dGrad)" stroke-width="2.5" stroke-dasharray="160 760" filter="url(#dGlow)">
+      <animate attributeName="stroke-dashoffset" from="920" to="0" dur="2.8s" repeatCount="indefinite"/>
     </path>
 
-    <!-- Pulse 2: Right -> Left (Teal -> Gold) -->
-    <path d="M 16 22 H 196 L 210 22 L 218 10 L 226 34 L 234 14 L 242 26 L 250 22 H 416 L 424 12 L 432 32 L 438 22 H 462 L 468 12 L 476 32 L 484 22 H 650 L 658 18 L 666 34 L 674 10 L 682 26 L 690 22 H 884"
-          fill="none" stroke="url(#wdPulseL)" stroke-width="2" stroke-dasharray="110 820" opacity="0.85" filter="url(#wdGlow)">
-      <animate attributeName="stroke-dashoffset" from="0" to="930" dur="3.4s" repeatCount="indefinite" />
-    </path>
+    <!-- Detailed 16-Bit Center Spider Emblem -->
+    <g transform="translate(435, 5)">
+      <rect x="0" y="0" width="30" height="30" rx="5" fill="#090d16" stroke="#ef4444" stroke-width="1.5"/>
 
-    <!-- Flanking Cyber Brackets -->
-    <rect x="412" y="18" width="4" height="8" fill="#f43f5e" opacity="0.8" />
-    <rect x="484" y="18" width="4" height="8" fill="#38bdf8" opacity="0.8" />
+      <!-- 8 Symmetrical Articulated Pixel Spider Legs -->
+      <!-- Front pair (upward) -->
+      <rect x="7" y="5" width="2" height="4" fill="#f8fafc"/>
+      <rect x="9" y="8" width="3" height="2" fill="#cbd5e1"/>
+      <rect x="21" y="5" width="2" height="4" fill="#f8fafc"/>
+      <rect x="18" y="8" width="3" height="2" fill="#cbd5e1"/>
 
-    <!-- Center 16-Bit Spider Badge -->
-    <g transform="translate(434, 6)">
-      <rect x="0" y="0" width="32" height="32" rx="6" fill="#050811" stroke="#f43f5e" stroke-width="1.8">
-        <animate attributeName="stroke" values="#f43f5e;#38bdf8;#f43f5e" dur="2.6s" repeatCount="indefinite" />
-      </rect>
-      <rect x="2" y="2" width="28" height="28" rx="4" fill="#090d16" />
+      <!-- Upper-mid pair -->
+      <rect x="4" y="9" width="3" height="2" fill="#f8fafc"/>
+      <rect x="7" y="10" width="4" height="2" fill="#cbd5e1"/>
+      <rect x="23" y="9" width="3" height="2" fill="#f8fafc"/>
+      <rect x="19" y="10" width="4" height="2" fill="#cbd5e1"/>
 
-      <!-- 16-bit Pixel Spider Emblem -->
-      <!-- Legs -->
-      <rect x="6" y="8" width="4" height="2" fill="#e2e8f0" />
-      <rect x="22" y="8" width="4" height="2" fill="#e2e8f0" />
-      <rect x="8" y="10" width="2" height="2" fill="#38bdf8" />
-      <rect x="22" y="10" width="2" height="2" fill="#38bdf8" />
+      <!-- Lower-mid pair -->
+      <rect x="4" y="16" width="3" height="2" fill="#f8fafc"/>
+      <rect x="7" y="15" width="4" height="2" fill="#cbd5e1"/>
+      <rect x="23" y="16" width="3" height="2" fill="#f8fafc"/>
+      <rect x="19" y="15" width="4" height="2" fill="#cbd5e1"/>
 
-      <rect x="5" y="14" width="5" height="2" fill="#e2e8f0" />
-      <rect x="22" y="14" width="5" height="2" fill="#e2e8f0" />
+      <!-- Rear pair (downward) -->
+      <rect x="7" y="21" width="2" height="4" fill="#f8fafc"/>
+      <rect x="9" y="19" width="3" height="2" fill="#cbd5e1"/>
+      <rect x="21" y="21" width="2" height="4" fill="#f8fafc"/>
+      <rect x="18" y="19" width="3" height="2" fill="#cbd5e1"/>
 
-      <rect x="6" y="18" width="4" height="2" fill="#e2e8f0" />
-      <rect x="22" y="18" width="4" height="2" fill="#e2e8f0" />
-
-      <rect x="8" y="22" width="4" height="2" fill="#38bdf8" />
-      <rect x="20" y="22" width="4" height="2" fill="#38bdf8" />
-      <rect x="7" y="24" width="3" height="2" fill="#e2e8f0" />
-      <rect x="22" y="24" width="3" height="2" fill="#e2e8f0" />
-
-      <!-- Spider Head & Abdomen -->
-      <rect x="13" y="8" width="6" height="4" fill="#f43f5e" />
-      <rect x="14" y="9" width="1" height="1" fill="#ffffff" />
-      <rect x="17" y="9" width="1" height="1" fill="#ffffff" />
-      <rect x="12" y="13" width="8" height="8" fill="#ef4444" />
-      <rect x="14" y="14" width="4" height="6" fill="#b91c1c" />
-      <rect x="14" y="21" width="4" height="3" fill="#ef4444" />
+      <!-- Detailed Spider Body (Head + Thorax + Tapered Abdomen) -->
+      <!-- Fangs / Head -->
+      <rect x="13" y="6" width="1" height="2" fill="#fca5a5"/>
+      <rect x="16" y="6" width="1" height="2" fill="#fca5a5"/>
+      <rect x="12" y="8" width="6" height="4" fill="#ef4444"/>
+      <rect x="13" y="9" width="1" height="1" fill="#ffffff"/>
+      <rect x="16" y="9" width="1" height="1" fill="#ffffff"/>
+      <!-- Thorax -->
+      <rect x="11" y="12" width="8" height="4" fill="#b91c1c"/>
+      <rect x="13" y="12" width="4" height="4" fill="#ef4444"/>
+      <!-- Abdomen -->
+      <rect x="12" y="16" width="6" height="6" fill="#ef4444"/>
+      <rect x="13" y="17" width="4" height="4" fill="#b91c1c"/>
+      <rect x="13" y="22" width="4" height="2" fill="#ef4444"/>
+      <rect x="14" y="24" width="2" height="1" fill="#b91c1c"/>
     </g>
   </g>
 </svg>
