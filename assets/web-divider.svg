@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 68" width="900" height="68" role="img" aria-label="animated spider web divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" role="img" aria-label="animated spider web divider">
   <defs>
     <linearGradient id="dGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ef4444" stop-opacity="0"/>
@@ -18,16 +18,16 @@
 
   <g shape-rendering="crispEdges">
     <!-- Static Web Silk Baseline -->
-    <line x1="0" y1="34" x2="900" y2="34" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <line x1="0" y1="24" x2="900" y2="24" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
 
     <!-- Animated Web Pulse (Left -> Right) -->
-    <path d="M 0 34 H 210 L 222 20 L 234 48 L 246 26 L 258 34 H 422 L 434 18 L 446 50 L 458 24 L 470 34 H 650 L 662 22 L 674 46 L 686 28 L 698 34 H 900"
-          fill="none" stroke="url(#dGrad)" stroke-width="3" stroke-dasharray="160 760" filter="url(#dGlow)">
+    <path d="M 0 24 H 210 L 222 12 L 234 36 L 246 18 L 258 24 H 430 L 442 10 L 454 38 L 466 16 L 478 24 H 650 L 662 14 L 674 34 L 686 19 L 698 24 H 900"
+          fill="none" stroke="url(#dGrad)" stroke-width="2.5" stroke-dasharray="160 760" filter="url(#dGlow)">
       <animate attributeName="stroke-dashoffset" from="920" to="0" dur="2.8s" repeatCount="indefinite"/>
     </path>
 
-    <!-- Detailed 16-Bit Center Spider Emblem (56x56 bold & prominent) -->
-    <g transform="translate(422, 6) scale(1.866)">
+    <!-- Detailed 16-Bit Center Spider Emblem (larger) -->
+    <g transform="translate(430.5, 4.5) scale(1.3)">
       <rect x="0" y="0" width="30" height="30" rx="5" fill="#090d16" stroke="#ef4444" stroke-width="1.5"/>
 
       <!-- 8 Symmetrical Articulated Pixel Spider Legs -->
